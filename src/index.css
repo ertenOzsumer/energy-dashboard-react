@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light dark; }
+.card { @apply bg-slate-900/70 border border-slate-800 rounded-2xl p-5 shadow-lg; }
+.metric { @apply text-sm text-slate-400; }
+.value { @apply text-2xl font-semibold text-slate-100; }
+.badge { @apply inline-flex items-center rounded-xl bg-slate-800 px-2 py-0.5 text-xs text-slate-300 border border-slate-700; }
